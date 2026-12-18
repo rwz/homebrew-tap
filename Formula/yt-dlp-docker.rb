@@ -2,7 +2,7 @@ class YtDlpDocker < Formula
   desc "Always-latest yt-dlp, run in Docker"
   homepage "https://github.com/rwz/yt-dlp-docker"
   url "https://github.com/rwz/yt-dlp-docker/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "9710813c2f0a4900a70e46db8d4b5ceed401e606d7690079bee7baf5f4edb423"
+  sha256 "0a131226f2a096bd45793e5dd352fb77c1e4189c22c4ca04a00d5a612447d95d"
   license "Unlicense"
   head "https://github.com/rwz/yt-dlp-docker.git", branch: "main"
 
